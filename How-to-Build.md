@@ -1,4 +1,6 @@
-# Unix-like systems
+# TO-DO List
+
+## Unix-like systems
 1. Install mono (4.x) and make sure xbuild is available in your PATH.
 2. Open a terminal window.
 3. Change directory to the TrickEmu folder
@@ -11,7 +13,7 @@ nuget restore TrickEmu.sln
 xbuild /p:Configuration=Release /p:TargetFrameworkVersion=v4.5 TrickEmu.sln
 ```
 
-# Windows
+## Windows
 1. Install Visual Studio 2015 (or 2012/2013) or SharpDevelop.
 2. Open `TrickEmu.sln`.
 3. Run a NuGet package restore.
