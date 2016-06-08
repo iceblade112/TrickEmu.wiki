@@ -1,4 +1,4 @@
-# TO-DO List
+# How to Build
 
 ## Unix-like systems
 1. Install mono (4.x) and make sure xbuild is available in your PATH.
