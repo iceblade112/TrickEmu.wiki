@@ -13,7 +13,7 @@ This list contains a tracker of functions that aren't done, are partially done, 
 ### Partially done
 * Character selection. Missing equipment on the list.
 * Character equipment. Can't equip items, but the default items (ears/tail) are there.
-* Character inventory
+* Character inventory. Can't use or equip any items.
 
 ### Finished
 * Capturing basic login packets
@@ -27,5 +27,4 @@ This list contains a tracker of functions that aren't done, are partially done, 
 * "Personal notice" (that's what the Chinese translates to! I forgot what it is in English.)
 * Hair color
 * Multiple character types
-* Inventory
 * Character deletion
